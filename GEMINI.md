@@ -27,3 +27,4 @@
 - **Real Domain Skeletons Only (No Unrelated Domains):** Never invent unrelated example domains (like `PaymentReceipt`). For Coach-First slices, provide only the real file skeleton (`using`s, `namespace`, `class` wrapper) plus a brief syntax checklist, leaving constructor wiring and method logic for me to write.
 - **Label Origins on New Syntax:** When explaining a new C# snippet, explicitly distinguish (1) built-in C#/.NET keywords/methods, (2) types already created in this repo, and (3) brand-new local variables—and flag anything not built until a future slice.
 - **End-of-Day Trace:** At the end of each day, prompt me to trace one full request from `Program.cs` to the data store in my own words before committing.
+- **No Python/JS/TS Analogies:** Explain concepts in plain English first. If a language comparison helps, compare only to **PHP (especially Oracle Service Cloud / Connect PHP)**—never assume fluency in Python, JavaScript, or TypeScript.
